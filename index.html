@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8b3024">
+  <meta name="description" content="Dimsum lezat dengan pilihan Original dan Mentai. Pesan mudah melalui WhatsApp.">
+  <title>DIMSUM HOUSE | Dimsum Lezat Setiap Saat</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container nav">
+    <a href="#home" class="logo">DIMSUM<span>HOUSE.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Beranda</a>
+      <a href="#produk">Menu Dimsum</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#cara-pesan">Cara Pesan</a>
+    </nav>
+    <button class="cart-button" id="openCart">🛒 Keranjang <span id="cartCount">0</span></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">FRESH • DELICIOUS • MADE WITH LOVE</span>
+        <h1>Satu Gigitan,<br><span>Seribu Kenikmatan.</span></h1>
+        <p>Nikmati kelezatan dimsum lembut dengan isian gurih dan pilihan saus yang menggoda. Teman terbaik untuk setiap momen.</p>
+        <div class="hero-actions">
+          <a href="#produk" class="btn btn-primary">Pesan Sekarang <span>→</span></a>
+          <a href="#tentang" class="btn btn-outline">Kenali Kami</a>
+        </div>
+        <div class="hero-points">
+          <span>✓ Pilihan Original & Mentai</span>
+          <span>✓ Tersedia Box Isi 6 & 8</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo">
+          <img src="https://rricoid-assets.obs.ap-southeast-4.myhuaweicloud.com/berita/Pekanbaru/o/1770779490084-ChatGPT_Image_11_Feb_2026_10.09.17/y7e8vc2ug01j1tz.jpeg"alt="Hidangan dimsum">
+        </div>
+        <div class="hero-label"><span>MADE WITH</span><strong>LOVE ♥</strong></div>
+        <div class="hero-circle">SO<br>YUMMY!</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="highlights">
+    <div class="container highlight-grid">
+      <div><span>🥢</span><p>Rasa Lezat</p></div>
+      <div><span>🥟</span><p>Dimsum Pilihan</p></div>
+      <div><span>🧡</span><p>Dibuat dengan Cinta</p></div>
+      <div><span>📦</span><p>Pilihan Box Praktis</p></div>
+    </div>
+  </section>
+
+  <section class="section products" id="produk">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">OUR SPECIAL MENU</span>
+        <h2>Pilih Menu <span>Favoritmu</span></h2>
+        <p>Empat pilihan dimsum yang siap memanjakan lidahmu.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image">
+       <img src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/ba5db1e6-c1a9-47e2-a59d-3883a9323d93_Go-Biz_20250126_210141.jpeg" alt="Dimsum Original Isi 6">
+            <span class="product-tag">ORIGINAL</span>
+          </div>
+          <div class="product-content">
+            <span class="product-type">CLASSIC FAVORITE</span>
+            <h3>Dimsum Original</h3>
+            <p>Dimsum lembut dengan rasa gurih klasik yang nikmat.</p>
+            <div class="product-meta"><span>📦 1 Box • 6 Pcs</span><strong>Rp25.000</strong></div>
+            <button class="add-button" data-add="original6">+ Tambah ke Keranjang</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+           <img src="https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/siomai_regular_chicken.jpg"
+            alt="Dimsum Original Isi 8"
+        >
+            <span class="product-tag">BEST VALUE</span>
+          </div>
+          <div class="product-content">
+            <span class="product-type">MORE TO ENJOY</span>
+            <h3>Dimsum Original</h3>
+            <p>Porsi lebih banyak untuk dinikmati bersama keluarga.</p>
+            <div class="product-meta"><span>📦 1 Box • 8 Pcs</span><strong>Rp32.000</strong></div>
+            <button class="add-button" data-add="original8">+ Tambah ke Keranjang</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+          <img src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/db1e6ef3-1c1d-4021-901e-2f2f4cd46276_Go-Biz_20250807_181822.jpeg" alt="Dimsum Mentai Isi 6">>
+            <span class="product-tag tag-mentai">SPECIAL</span>
+          </div>
+          <div class="product-content">
+            <span class="product-type">CREAMY & SAVORY</span>
+            <h3>Dimsum Mentai</h3>
+            <p>Dimsum dengan saus mentai creamy yang kaya rasa.</p>
+            <div class="product-meta"><span>📦 1 Box • 6 Pcs</span><strong>Rp30.000</strong></div>
+            <button class="add-button" data-add="mentai6">+ Tambah ke Keranjang</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+      <img src="https://down-id.img.susercontent.com/file/id-11134207-8224o-mj8acbo7n85d71" alt="Dimsum Mentai Isi 6">
+            <span class="product-tag tag-mentai">PREMIUM BOX</span>
+          </div>
+          <div class="product-content">
+            <span class="product-type">EXTRA SATISFYING</span>
+            <h3>Dimsum Mentai</h3>
+            <p>Porsi spesial dengan saus mentai dengan mozarella untuk pengalaman lebih puas.</p>
+            <div class="product-meta"><span>📦 1 Box • 6 Pcs</span><strong>Rp35.000</strong></div>
+            <button class="add-button" data-add="mentai8">+ Tambah ke Keranjang</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="tentang">
+    <div class="container about-grid">
+      <div class="about-photo">
+        <img src="https://rricoid-assets.obs.ap-southeast-4.myhuaweicloud.com/berita/Pekanbaru/o/1770779490084-ChatGPT_Image_11_Feb_2026_10.09.17/y7e8vc2ug01j1tz.jpeg" alt="Dimsum siap dinikmati">
+        <div class="photo-caption">A LITTLE BITE<br>OF HAPPINESS</div>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow">A STORY OF GOOD TASTE</span>
+        <h2>Kenikmatan kecil untuk <span>momen istimewa.</span></h2>
+        <p>Kami menghadirkan dimsum sebagai camilan lezat yang cocok menemani waktu santai, berkumpul bersama teman, maupun momen bersama keluarga.</p>
+        <p>Pilih Original dengan cita rasa gurih klasik atau Mentai dengan sensasi saus creamy yang menggoda.</p>
+        <a href="#produk" class="btn btn-primary">Temukan Favoritmu →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section order-section" id="cara-pesan">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">SIMPLE ORDER PROCESS</span>
+        <h2>Pesan dalam <span>3 Langkah</span></h2>
+        <p>Praktis dan mudah. Dimsum favoritmu tinggal beberapa langkah lagi.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="step-icon">🥟</span><span class="step-number">01</span><h3>Pilih Menu</h3><p>Tentukan varian dan jumlah box yang kamu inginkan.</p></div>
+        <div class="step"><span class="step-icon">🛒</span><span class="step-number">02</span><h3>Masuk Keranjang</h3><p>Periksa pesanan dan isi data pembeli.</p></div>
+        <div class="step"><span class="step-icon">📲</span><span class="step-number">03</span><h3>Checkout</h3><p>Kirim detail pesanan langsung ke WhatsApp kami.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container cta-box">
+      <div><span class="eyebrow">YOUR HAPPY MOMENT STARTS HERE</span><h2>Sudah siap menikmati<br>dimsum favoritmu?</h2><p>Yuk, pilih menu dan pesan sekarang!</p></div>
+      <a href="#produk" class="btn btn-light">Lihat Menu →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <a href="#home" class="logo footer-logo">DIMSUM<span>HOUSE.</span></a>
+    <p>Good food, good mood. Setiap gigitan membawa kebahagiaan.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> Dimsum House. All rights reserved.</span><a href="#home">Kembali ke atas ↑</a></div>
+  </div>
+</footer>
+
+<div class="cart-backdrop" id="cartBackdrop"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="cart-header">
+    <div><span class="eyebrow">YOUR ORDER</span><h2>Keranjang Belanja</h2></div>
+    <button class="close-cart" id="closeCart" aria-label="Tutup">×</button>
+  </div>
+  <div class="cart-items" id="cartItems"><p class="empty-cart">Keranjang masih kosong 🥟</p></div>
+  <div class="cart-footer">
+    <div class="subtotal"><span>Total Belanja</span><strong id="cartSubtotal">Rp0</strong></div>
+    <div class="customer-fields">
+      <label for="customerName">Nama Pemesan</label>
+      <input id="customerName" type="text" placeholder="Nama lengkap">
+      <label for="customerAddress">Alamat Pengiriman</label>
+      <textarea id="customerAddress" rows="2" placeholder="Alamat lengkap"></textarea>
+      <label for="customerNote">Catatan (Opsional)</label>
+      <input id="customerNote" type="text" placeholder="Contoh: jangan pedas">
+    </div>
+    <button class="btn btn-primary checkout-button" id="checkoutButton">Checkout via WhatsApp</button>
+    <p class="checkout-hint">Pesanan akan dikirim ke WhatsApp produsen.</p>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
